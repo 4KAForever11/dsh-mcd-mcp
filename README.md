@@ -7,6 +7,8 @@
 
 > Token 由你自己去 <https://open.mcd.cn/mcp> 生成,插件不内置任何凭证。
 
+[![@4KAForever11/dsh-mcd-mcp 趋势：GitHub 星标与 npm 下载](https://www.dsh.so/zh/embed/trend/dsh-mcd-mcp.svg)](https://www.dsh.so/zh/artifact/dsh-mcd-mcp/)
+
 ## 装
 
 从 npm 装(推荐):
@@ -164,4 +166,5 @@ npm test          # 先做凭证扫描,再跑 node --test(自带 mock MCP 服务
 MIT
 
 [![M8ven Score](https://m8ven.ai/badge/mcp/4kaforever11-dsh-mcd-mcp-1f4487?v=7f892b4c39fb3b39504f03d1b0f0ae74)](https://m8ven.ai/mcp/4kaforever11-dsh-mcd-mcp-1f4487?s=readme)
+[![dsh.so risk](https://cdn.dsh.so/badge/dsh-mcd-mcp.svg)](https://www.dsh.so/artifact/dsh-mcd-mcp/?ref=badge)
 
